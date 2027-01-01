@@ -1,26 +1,44 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Will, you wait?</title>
-    </head>
-    <body>
-        <head>
-            <h4>HomePage-Will, you wait?</h4>
-            <p>Pangkas rambut willberg</p>
-            <span>Buka</span>
-        </head>
-        <main>
-            <section>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda — Will, you wait?</title>
+    <link rel="stylesheet" href="../../static/css/user/homepage.css">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Alatsi&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="brand">
+                <div class="logo">
+                    <span class="material-symbols-outlined">content_cut</span>
+                </div>
+                <div class="brand-text">
+                    <h2>Will, you wait?</h2>
+                    <p>Pangkas Rambut Kencana</p>
+                </div>
+            </div>
+            <span class="status">Buka</span>
+        </header>
+        <main class="main-content">
+            <article class="card current-queue">
                 <p>Sedang Dilayani:</p>
-                <h2>A01</h2>
-            </section>
-            <section>
-                <p>Menunggu:</p>
-                <p>2 Orang</p>
-            </section>
-            <button>Ambil Nomor</button>
+                <h1>A05</h1>
+            </article>
+
+            <article class="card waiting-queue">
+                <div class="waiting-info">
+                    <span class="material-symbols-outlined">group</span>
+                    <p>Menunggu:</p>
+                </div>
+                <strong>3 orang</strong>
+            </article>
         </main>
-    </body>
+        <footer class="footer">
+            <a href="fillname.html" class="btn-antrian">Ambil Nomor</a>
+        </footer>
+    </div>
+</body>
 </html>

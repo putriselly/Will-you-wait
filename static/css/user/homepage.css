@@ -1,0 +1,182 @@
+/* Pengaturan dasar halaman */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Alatsi', sans-serif;
+    background-color: #ffffff;
+    color: #1b1b1e;
+}
+
+/* Container utama */
+.container {
+    max-width: 448px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #142642;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.brand-text h2 {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #142642;
+}
+
+.brand-text p {
+    font-size: 14px;
+    color: #44474d;
+}
+
+/* Status barbershop */
+.status {
+    padding: 4px 16px;
+    border-radius: 9999px;
+    background-color: #d6e3ff;
+    color: #081b37;
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Konten utama */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin: auto 0;
+}
+
+/* Desain dasar kartu */
+.card {
+    width: 100%;
+    background-color: #f5f3f6;
+    border-radius: 24px;
+}
+
+/* Kartu nomor yang sedang dilayani */
+.current-queue {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+
+.current-queue p {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #44474d;
+}
+
+.current-queue h1 {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 32px;
+    line-height: 38px;
+    font-weight: 700;
+    color: #142642;
+    letter-spacing: -0.5px;
+}
+
+/* Kartu jumlah pelanggan yang menunggu */
+.waiting-queue {
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.waiting-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.waiting-info span {
+    color: #142642;
+}
+
+.waiting-info p {
+    font-size: 16px;
+}
+
+.waiting-queue strong {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #142642;
+}
+
+/* Bagian bawah halaman */
+.footer {
+    padding-top: 16px;
+}
+
+/* Tombol ambil nomor */
+.btn-antrian {
+    width: 100%;
+    min-height: 56px;
+    padding: 16px 24px;
+    border-radius: 16px;
+    background-color: #a33e00;
+    color: #ffffff;
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.1s ease-out;
+}
+
+/* Efek ketika tombol diarahkan atau ditekan */
+.btn-antrian:hover {
+    background-color: #fd6c1a;
+    color: #360f00;
+}
+
+.btn-antrian:active {
+    transform: scale(0.99);
+}
+
+.btn-antrian:focus-visible {
+    outline: 2px solid #142642;
+    outline-offset: 2px;
+}

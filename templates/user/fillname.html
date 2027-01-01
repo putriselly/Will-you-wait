@@ -1,25 +1,41 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>TakeNumber-Will, you wait?</title>
-    </head>
-    <body>
-        <head>
-            <h4>Will, you wait?</h4>
-            <p>Pangkas rambut willberg</p>
-            <span>Buka</span>
-        </head>
-        <main>
-            <section>
-                <h2>Masukan namamu</h2>
-                <p>Agar kami tau siapa yang harus dipanggil saat giliran tiba</p>
-                <p>Nama Kamu</p>
-                <input type="text" placeholder="Contoh: Budi"/>
-            </section>
-            <button>Ambil</button>
-            <button>Kembali</button>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isi Nama — Will, you wait?</title>
+    <link rel="stylesheet" href="../../static/css/user/fillname.css">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Alatsi&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="material-symbols-outlined">content_cut</span>
+            </div>
+
+            <div class="brand-text">
+                <h2>Will, you wait?</h2>
+                <p>Pangkas Rambut Kencana</p>
+            </div>
+        </header>
+        <main class="main-content">
+            <div class="intro">
+                <h1>Masukkan namamu</h1>
+                <p>Agar kami tahu siapa yang harus dipanggil saat giliran tiba.</p>
+            </div>
+            <form class="form-antrian">
+                <label for="nama">Nama kamu</label>
+                <input type="text" id="nama" name="nama" placeholder="Contoh: Budi" required>
+
+                <a href="queuenumber.html" class="btn-ambil">Ambil</a>
+            </form>
         </main>
-    </body>
+        <footer class="footer">
+            <a href="homepage.html" class="btn-kembali">Kembali</a>
+        </footer>
+
+    </div>
+</body>
 </html>

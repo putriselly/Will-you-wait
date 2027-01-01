@@ -1,28 +1,48 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Queue-Will, you wait?</title>
-    </head>
-    <body>
-        <head>
-            <h4>Will, you wait?</h4>
-            <p>Pangkas rambut willberg</p>
-            <span>Buka</span>
-        </head>
-        <main>
-            <section>
-                <p>Nomor antrean kamu</p>
-                <h2>A02</h2>
-            </section>
-            <section>
-                <p>Di depanmu:</p>
-                <p>2 Orang</p>
-                <p>Sedang dilayani:</p>
-                <p>A01</p>
-            </section>
-            <button>Batalkan</button>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nomor Saya — Will, you wait?</title>
+    <link rel="stylesheet" href="../../static/css/user/queuenumber.css">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Alatsi&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="brand">
+                <div class="logo">
+                    <span class="material-symbols-outlined">content_cut</span>
+                </div>
+                <div class="brand-text">
+                    <h2>Will, you wait?</h2>
+                    <p>Pangkas Rambut Kencana</p>
+                </div>
+            </div>
+        </header>
+        <main class="main-content">
+            <article class="card nomor-antrean">
+                <p>Nomor Antrean Kamu</p>
+                <h1>A08</h1>
+            </article>
+
+            <div class="info-antrean">
+                <article class="card info-card">
+                    <span>Di depanmu:</span>
+                    <strong>2 orang</strong>
+                </article>
+
+                <article class="card info-card">
+                    <span>Sedang Dilayani:</span>
+                    <strong>A05</strong>
+                </article>
+            </div>
         </main>
-    </body>
+
+        <footer class="footer">
+            <a href="homepage.html" class="btn-batal">Batalkan</a>
+        </footer>
+    </div>
+</body>
 </html>
