@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasbor Antrean — Will, you wait?</title>
+
+    <!-- Menghubungkan halaman dengan CSS -->
+    <link rel="stylesheet" href="../../static/css/admin/dashboard.css">
+
+    <!-- Font dan ikon Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alatsi&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Header admin -->
+        <header class="header">
+            <div class="brand">
+                <div class="logo">
+                    <span class="material-symbols-outlined">content_cut</span>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">Will, you wait?</span>
+                    <span class="barbershop-name">Mode Admin</span>
+                </div>
+            </div>
+
+            <!-- Tombol keluar -->
+            <a href="login.html" class="btn-logout">
+                <span class="material-symbols-outlined">logout</span>
+                Keluar
+            </a>
+        </header>
+
+        <main class="main-content">
+
+            <!-- Tombol buka dan tutup antrean -->
+            <label class="queue-control">
+                <div class="control-text">
+                    <span class="material-symbols-outlined">storefront</span>
+                    <span>Buka/Tutup antrean</span>
+                </div>
+
+                <div class="switch">
+                    <input type="checkbox" id="queue-toggle" checked>
+                    <span class="slider"></span>
+                </div>
+            </label>
+
+            <!-- Pelanggan yang sedang dilayani -->
+            <article class="current-customer">
+                <div class="customer-header">
+                    <span>Sedang Dilayani</span>
+                    <span class="status-badge">Aktif</span>
+                </div>
+
+                <h1>A05 - Budi</h1>
+
+                <!-- Tombol pengelolaan antrean -->
+                <div class="customer-actions">
+                    <button class="btn-next" type="button">
+                        <span class="material-symbols-outlined">campaign</span>
+                        Panggil Berikutnya
+                    </button>
+
+                    <div class="action-row">
+                        <button class="btn-finish" type="button">
+                            <span class="material-symbols-outlined">check_circle</span>
+                            Selesai
+                        </button>
+
+                        <button class="btn-skip" type="button">
+                            <span class="material-symbols-outlined">skip_next</span>
+                            Lewati
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Daftar pelanggan yang menunggu -->
+            <section class="waiting-section">
+                <div class="waiting-header">
+                    <h2>Daftar Menunggu</h2>
+                    <span>3 orang</span>
+                </div>
+
+                <ul class="waiting-list">
+                    <li>
+                        <div class="customer-info">
+                            <span class="queue-number">A06</span>
+                            <span>Andi</span>
+                        </div>
+                        <span class="waiting-status">Menunggu</span>
+                    </li>
+
+                    <li>
+                        <div class="customer-info">
+                            <span class="queue-number">A07</span>
+                            <span>Rizky</span>
+                        </div>
+                        <span class="waiting-status">Menunggu</span>
+                    </li>
+
+                    <li>
+                        <div class="customer-info">
+                            <span class="queue-number">A08</span>
+                            <span>Dika</span>
+                        </div>
+                        <span class="waiting-status">Menunggu</span>
+                    </li>
+                </ul>
+
+                <!-- Tombol tambah pelanggan -->
+                <a href="addcustomer.html" class="btn-add">
+                    <span class="material-symbols-outlined">person_add</span>
+                    Tambah Pelanggan
+                </a>
+            </section>
+
+        </main>
+
+        <!-- Navigasi bawah admin -->
+        <nav class="bottom-nav">
+            <div class="nav-container">
+                <a href="dashboard.html" class="nav-item active">
+                    <span class="material-symbols-outlined">format_list_numbered</span>
+                    <span>Antrean</span>
+                </a>
+
+                <a href="dailyrecap.html" class="nav-item">
+                    <span class="material-symbols-outlined">bar_chart</span>
+                    <span>Rekap</span>
+                </a>
+            </div>
+        </nav>
+
+    </div>
+</body>
+</html>

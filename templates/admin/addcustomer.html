@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Pelanggan — Will, you wait?</title>
+
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="../../static/css/admin/addcustomer.css">
+
+    <!-- Font yang digunakan pada aplikasi -->
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Alatsi&display=swap" rel="stylesheet">
+
+    <!-- Icon Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header halaman -->
+        <header class="header">
+            <a href="dasbor_antrean.html" class="back-icon" aria-label="Kembali">
+                <span class="material-symbols-outlined">arrow_back</span>
+            </a>
+
+            <div class="header-title">
+                <h2>Tambah Pelanggan</h2>
+                <p>Will, you wait?</p>
+            </div>
+        </header>
+
+        <!-- Konten utama -->
+        <main class="main-content">
+
+            <!-- Judul dan deskripsi halaman -->
+            <div class="page-heading">
+                <h1>Tambah ke antrean</h1>
+                <p>Untuk pelanggan yang datang langsung ke lokasi tanpa ponsel.</p>
+            </div>
+
+            <!-- Form tambah pelanggan -->
+            <form class="customer-form">
+
+                <!-- Input nama pelanggan -->
+                <div class="form-group">
+                    <label for="nama_pelanggan">Nama pelanggan</label>
+                    <input
+                        type="text"
+                        id="nama_pelanggan"
+                        name="nama_pelanggan"
+                        placeholder="Contoh: Fajar"
+                        required
+                    >
+                </div>
+
+                <!-- Tombol simpan pelanggan -->
+                <button type="submit" class="btn-simpan">
+                    Simpan
+                </button>
+
+            </form>
+        </main>
+
+        <!-- Tombol kembali -->
+        <footer class="footer">
+            <a href="dashboard.html" class="btn-kembali">
+                Kembali
+            </a>
+        </footer>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,191 @@
+/* Pengaturan dasar halaman */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #1b1b1e;
+    font-family: "Alatsi", sans-serif;
+}
+
+/* Membatasi lebar halaman seperti tampilan mobile */
+.container {
+    max-width: 448px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+/* Bagian header */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Tombol kembali berbentuk lingkaran */
+.back-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #f5f3f6;
+    color: #142642;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    flex-shrink: 0;
+    transition: background-color 0.2s;
+}
+
+.back-icon:hover {
+    background-color: #efedf0;
+}
+
+/* Judul pada header */
+.header-title h2 {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #142642;
+}
+
+.header-title p {
+    font-size: 14px;
+    line-height: 20px;
+    color: #44474d;
+}
+
+/* Konten utama berada di tengah halaman */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin: auto 0;
+}
+
+/* Judul dan deskripsi */
+.page-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.page-heading h1 {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 34px;
+    color: #142642;
+}
+
+.page-heading p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #44474d;
+}
+
+/* Form pelanggan */
+.customer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Kelompok label dan input */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #142642;
+}
+
+/* Input nama pelanggan */
+.form-group input {
+    width: 100%;
+    min-height: 56px;
+    padding: 16px;
+    border: 1px solid #c5c6ce;
+    border-radius: 16px;
+    background-color: #f5f3f6;
+    font-family: "Alatsi", sans-serif;
+    font-size: 16px;
+    color: #1b1b1e;
+    outline: none;
+}
+
+.form-group input::placeholder {
+    color: #44474d;
+}
+
+/* Efek ketika input dipilih */
+.form-group input:focus {
+    border-color: #142642;
+    box-shadow: 0 0 0 2px rgba(20, 38, 66, 0.2);
+}
+
+/* Tombol simpan */
+.btn-simpan {
+    width: 100%;
+    min-height: 56px;
+    padding: 16px 24px;
+    border: none;
+    border-radius: 16px;
+    background-color: #a33e00;
+    color: #ffffff;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-simpan:hover {
+    background-color: #fd6c1a;
+    color: #360f00;
+}
+
+.btn-simpan:active {
+    transform: scale(0.99);
+}
+
+/* Footer halaman */
+.footer {
+    display: flex;
+    justify-content: center;
+    padding-top: 16px;
+}
+
+/* Tombol kembali di bagian bawah */
+.btn-kembali {
+    min-height: 48px;
+    padding: 8px 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    color: #142642;
+    text-decoration: none;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.btn-kembali:hover {
+    background-color: #f5f3f6;
+}

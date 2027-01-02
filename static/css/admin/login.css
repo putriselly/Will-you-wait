@@ -1,0 +1,188 @@
+/* Pengaturan dasar halaman */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #1b1b1e;
+    font-family: "Alatsi", sans-serif;
+}
+
+/* Container utama */
+.container {
+    min-height: 100vh;
+    max-width: 448px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+/* Header aplikasi */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Logo berbentuk lingkaran */
+.logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #142642;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #142642;
+}
+
+.barbershop-name {
+    font-size: 14px;
+    line-height: 20px;
+    color: #44474d;
+}
+
+/* Konten login berada di tengah halaman */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin: auto 0;
+}
+
+/* Judul halaman login */
+.login-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.login-heading h1 {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 34px;
+    color: #142642;
+}
+
+.login-heading p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #44474d;
+}
+
+/* Form login */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Label nama pengguna dan kata sandi */
+.form-group label {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 22px;
+    color: #142642;
+}
+
+/* Kolom input */
+.form-group input {
+    width: 100%;
+    min-height: 56px;
+    padding: 16px;
+    border: 1px solid #c5c6ce;
+    border-radius: 16px;
+    background-color: #f5f3f6;
+    color: #1b1b1e;
+    font-family: "Alatsi", sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.form-group input::placeholder {
+    color: #44474d;
+}
+
+/* Tampilan input ketika sedang dipilih */
+.form-group input:focus {
+    outline: none;
+    border-color: #142642;
+    box-shadow: 0 0 0 2px rgba(20, 38, 66, 0.2);
+}
+
+/* Tombol masuk */
+.btn-login {
+    width: 100%;
+    min-height: 56px;
+    margin-top: 8px;
+    padding: 16px 24px;
+    border-radius: 16px;
+    background-color: #a33e00;
+    color: #ffffff;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.1s ease-out;
+}
+
+/* Efek ketika kursor diarahkan ke tombol */
+.btn-login:hover {
+    background-color: #fd6c1a;
+    color: #360f00;
+}
+
+.btn-login:active {
+    transform: scale(0.99);
+}
+
+/* Bagian bawah halaman */
+.footer {
+    padding-top: 16px;
+    text-align: center;
+}
+
+.footer p {
+    font-size: 14px;
+    line-height: 20px;
+    color: #44474d;
+}
+
+/* Pengaturan ikon */
+.material-symbols-outlined {
+    display: inline-block;
+    font-size: 24px;
+    line-height: 1;
+    white-space: nowrap;
+}

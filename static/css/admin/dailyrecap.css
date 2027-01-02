@@ -1,0 +1,239 @@
+/* Pengaturan dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #1b1b1e;
+    font-family: "Alatsi", sans-serif;
+}
+
+/* Membatasi lebar halaman */
+.container {
+    max-width: 448px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 24px 24px 112px;
+    background-color: #ffffff;
+}
+
+/* Header halaman */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+/* Logo dan nama aplikasi */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #142642;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.brand-text h2 {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #142642;
+}
+
+.brand-text p {
+    font-size: 14px;
+    line-height: 20px;
+    color: #44474d;
+}
+
+/* Tombol keluar */
+.btn-logout {
+    min-height: 44px;
+    padding: 4px 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    border-radius: 16px;
+    color: #142642;
+    text-decoration: none;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-logout:hover {
+    background-color: #f5f3f6;
+}
+
+/* Konten utama */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Judul dan deskripsi */
+.page-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.page-heading h1 {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 34px;
+    color: #142642;
+}
+
+.page-heading p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #44474d;
+}
+
+/* Daftar kartu rekap */
+.rekap-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Kartu rekap */
+.rekap-card {
+    width: 100%;
+    padding: 24px;
+    border-radius: 24px;
+    background-color: #f5f3f6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+/* Informasi di dalam kartu */
+.card-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Icon berbentuk lingkaran */
+.card-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Warna icon selesai */
+.icon-selesai {
+    background-color: #15803d;
+    color: #ffffff;
+}
+
+/* Warna icon dilewati */
+.icon-dilewati {
+    background-color: #ffede7;
+    color: #581e00;
+}
+
+/* Warna icon batal */
+.icon-batal {
+    background-color: #ffdad6;
+    color: #93000a;
+}
+
+/* Judul dan deskripsi kartu */
+.card-text h3 {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #142642;
+}
+
+.card-text p {
+    font-size: 14px;
+    line-height: 20px;
+    color: #44474d;
+}
+
+/* Jumlah pelanggan */
+.card-number {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 38px;
+    color: #142642;
+}
+
+/* Navigasi bawah */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 448px;
+    padding: 8px 24px;
+    background-color: #ffffff;
+    border-top: 1px solid #c5c6ce;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    z-index: 100;
+}
+
+/* Item navigasi */
+.nav-item {
+    min-height: 52px;
+    padding: 4px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    text-decoration: none;
+    color: #44474d;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.nav-item:hover {
+    background-color: #f5f3f6;
+}
+
+/* Navigasi yang sedang aktif */
+.nav-item.active {
+    background-color: #d6e3ff;
+    color: #081b37;
+}
+
+/* Mengisi icon pada navigasi aktif */
+.nav-item.active .material-symbols-outlined {
+    font-variation-settings: "FILL" 1;
+}

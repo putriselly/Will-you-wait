@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekap Harian — Will, you wait?</title>
+
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="../../static/css/admin/dailyrecap.css">
+
+    <!-- Font aplikasi -->
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Alatsi&display=swap" rel="stylesheet">
+
+    <!-- Icon Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header admin -->
+        <header class="header">
+            <div class="brand">
+                <div class="brand-icon">
+                    <span class="material-symbols-outlined">content_cut</span>
+                </div>
+
+                <div class="brand-text">
+                    <h2>Will, you wait?</h2>
+                    <p>Mode Admin</p>
+                </div>
+            </div>
+
+            <!-- Tombol keluar -->
+            <a href="login.html" class="btn-logout">
+                <span class="material-symbols-outlined">logout</span>
+                Keluar
+            </a>
+        </header>
+
+        <!-- Konten utama -->
+        <main class="main-content">
+
+            <div class="page-heading">
+                <h1>Rekap Harian</h1>
+                <p>Ringkasan antrean hari ini</p>
+            </div>
+
+            <!-- Kumpulan kartu rekap -->
+            <div class="rekap-list">
+
+                <!-- Rekap pelanggan selesai -->
+                <article class="rekap-card">
+                    <div class="card-info">
+                        <div class="card-icon icon-selesai">
+                            <span class="material-symbols-outlined">check_circle</span>
+                        </div>
+
+                        <div class="card-text">
+                            <h3>Selesai</h3>
+                            <p>Pelanggan terlayani</p>
+                        </div>
+                    </div>
+
+                    <span class="card-number">14</span>
+                </article>
+
+                <!-- Rekap pelanggan dilewati -->
+                <article class="rekap-card">
+                    <div class="card-info">
+                        <div class="card-icon icon-dilewati">
+                            <span class="material-symbols-outlined">skip_next</span>
+                        </div>
+
+                        <div class="card-text">
+                            <h3>Dilewati</h3>
+                            <p>Tidak hadir saat dipanggil</p>
+                        </div>
+                    </div>
+
+                    <span class="card-number">2</span>
+                </article>
+
+                <!-- Rekap pelanggan batal -->
+                <article class="rekap-card">
+                    <div class="card-info">
+                        <div class="card-icon icon-batal">
+                            <span class="material-symbols-outlined">cancel</span>
+                        </div>
+
+                        <div class="card-text">
+                            <h3>Batal</h3>
+                            <p>Dibatalkan pelanggan</p>
+                        </div>
+                    </div>
+
+                    <span class="card-number">1</span>
+                </article>
+
+            </div>
+        </main>
+
+        <!-- Navigasi bawah admin -->
+        <nav class="bottom-nav">
+
+            <a href="dashboard.html" class="nav-item">
+                <span class="material-symbols-outlined">format_list_numbered</span>
+                <span>Antrean</span>
+            </a>
+
+            <a href="dailyrecap.html" class="nav-item active" aria-current="page">
+                <span class="material-symbols-outlined">bar_chart</span>
+                <span>Rekap</span>
+            </a>
+
+        </nav>
+
+    </div>
+
+</body>
+</html>

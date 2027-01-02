@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Admin — Will, you wait?</title>
+
+    <!-- Menghubungkan halaman dengan CSS -->
+    <link rel="stylesheet" href="../../static/css/admin/login.css">
+
+    <!-- Font dan ikon Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alatsi&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Header aplikasi -->
+        <header class="header">
+            <div class="logo">
+                <span class="material-symbols-outlined">content_cut</span>
+            </div>
+            <div class="brand-text">
+                <span class="brand-name">Will, you wait?</span>
+                <span class="barbershop-name">Pangkas Rambut Kencana</span>
+            </div>
+        </header>
+
+        <!-- Konten utama login -->
+        <main class="main-content">
+            <div class="login-heading">
+                <h1>Masuk Admin</h1>
+                <p>Kelola antrean pangkas rambut dengan mudah.</p>
+            </div>
+
+            <!-- Form login admin -->
+            <form class="login-form">
+                <div class="form-group">
+                    <label for="username">Nama pengguna</label>
+                    <input type="text" id="username" name="username"
+                        placeholder="Masukkan nama pengguna"
+                        autocomplete="username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Kata sandi</label>
+                    <input type="password" id="password" name="password"
+                        placeholder="Masukkan kata sandi"
+                        autocomplete="current-password" required>
+                </div>
+
+                <!-- Sementara menuju dashboard untuk pengujian tampilan -->
+                <a href="../admin-dasbor-antrean/dashboard.html" class="btn-login">
+                    Masuk
+                </a>
+            </form>
+        </main>
+
+        <!-- Bagian bawah halaman -->
+        <footer class="footer">
+            <p>Panel Khusus Barberman</p>
+        </footer>
+
+    </div>
+</body>
+</html>
